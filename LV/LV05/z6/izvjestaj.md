@@ -1,4 +1,4 @@
-# LV05 – HTTP protokol i Postman (Zadatak 2)
+# LV05 – Zadatak 6 – Postman i TMDB API
 
 ## 1. Registracija i dokumentacija
 
@@ -16,9 +16,9 @@ Parametar `api_key` koristila sam za autentifikaciju, a parametar `query` za uno
 
 Za slanje zahtjeva koristila sam Postman i odabrala GET metodu jer sam željela dobiti podatke o filmovima.
 
-U Params sam unijela svoj API ključ i naziv filma Titanic.
+U kartici Params unijela sam svoj API ključ i naziv filma Titanic.
 
-Prilikom slanja zahtjeva imala sam problema sa statusnim kodovima 401 i 403. Nakon što sam ispravila postavke zahtjeva, dobila sam status 200 OK i podatke o filmovima.
+Nakon slanja zahtjeva dobila sam status 200 OK, što znači da je zahtjev uspješno izvršen.
 
 ## 3. Odgovor servera
 
@@ -30,8 +30,10 @@ Nakon uspješnog slanja zahtjeva dobila sam sljedeće rezultate:
 - Vrijeme odgovora: 241 ms
 - Veličina odgovora: 5.76 KB
 - Format odgovora: JSON
+- Ukupan broj rezultata: 217
+- Ukupan broj stranica: 11
 
-U odgovoru servera dobila sam podatke o pronađenim filmovima, kao što su naziv filma, ID, opis, originalni jezik i ostali podaci.
+U odgovoru servera dobila sam podatke o pronađenim filmovima, kao što su naziv filma, ID, opis, originalni jezik, datum izlaska i ocjena filma.
 
 Odgovor servera sačuvala sam u datoteci [odgovor.json](odgovor.json).
 
@@ -54,21 +56,21 @@ U kartici Headers pregledala sam zaglavlja koja je server vratio prilikom pretho
 |---|---|
 | :status | Prikazuje statusni kod odgovora. |
 | content-type | Označava format podataka koje server vraća. |
-| date | Vrijeme nastanka odgovora. |
+| date | Prikazuje datum i vrijeme nastanka odgovora. |
 | etag | Oznaka verzije resursa. |
 | x-az | Oznaka zone u kojoj se nalazi serverska infrastruktura. |
-| server | Informacija o softveru servera. |
+| server | Daje informacije o softveru servera. |
 | x-gateway-cache-status | Pokazuje da li je odgovor pronađen u kešu gatewaya. |
 | x-task-id | Identifikator zadatka na serveru. |
-| cache-control | Određuje način i vrijeme čuvanja podataka u kešu. |
-| content-encoding | Način kompresije podataka. |
+| cache-control | Određuje pravila čuvanja podataka u kešu. |
+| content-encoding | Označava način kompresije podataka. |
 | x-cache | Pokazuje da li je odgovor pronađen u CloudFront kešu. |
-| via | Informacije o posredniku kroz kojeg je odgovor prošao. |
+| via | Daje informacije o posredniku kroz kojeg je odgovor prošao. |
 | x-amz-cf-pop | Oznaka CloudFront lokacije. |
-| alt-svc | Informacije o alternativnom načinu povezivanja. |
+| alt-svc | Daje informacije o alternativnom načinu povezivanja. |
 | x-amz-cf-id | Identifikator CloudFront zahtjeva. |
 | vary | Određuje prema kojim zaglavljima se razlikuju keširani odgovori. |
 
 ## Zaključak
 
-Kroz ovaj zadatak naučila sam kako koristiti Postman za slanje HTTP zahtjeva prema API-ju, kako koristiti API ključ i parametre za pretragu te kako analizirati odgovor servera. Uspješno sam pretražila film Titanic i dobila podatke u JSON formatu.
+Kroz ovaj zadatak naučila sam kako koristiti Postman za slanje HTTP zahtjeva, čemu služi API ključ i kako pomoću parametara mogu pretraživati podatke. Uspješno sam pretražila film Titanic, dobila podatke u JSON formatu i analizirala zaglavlja odgovora servera.
