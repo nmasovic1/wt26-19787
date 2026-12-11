@@ -1,6 +1,400 @@
 {
-  "page": 1,
-  "results": [],
-  "total_pages": 1,
-  "total_results": 0
+    "page": 1,
+    "results": [
+        {
+            "adult": false,
+            "backdrop_path": "/sCzcYW9h55WcesOqA12cgEr9Exw.jpg",
+            "genre_ids": [
+                18,
+                10749
+            ],
+            "id": 597,
+            "title": "Titanic",
+            "original_language": "en",
+            "original_title": "Titanic",
+            "overview": "101-year-old Rose DeWitt Bukater tells the story of her life aboard the Titanic, 84 years later. A young Rose boards the ship with her mother and fiancé. Meanwhile, Jack Dawson and Fabrizio De Rossi win third-class tickets aboard the ship. Rose tells the whole story from Titanic's departure through to its death—on its first and last voyage—on April 15, 1912.",
+            "popularity": 38.8608,
+            "poster_path": "/9xjZS2rlVxm8SFx8kPC3aIGCOYQ.jpg",
+            "release_date": "1997-12-18",
+            "softcore": false,
+            "video": false,
+            "vote_average": 7.9,
+            "vote_count": 28235
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/ahbx803wrITvlSjxLyp0Sfkzy3s.jpg",
+            "genre_ids": [
+                18,
+                10749
+            ],
+            "id": 16535,
+            "title": "Titanic",
+            "original_language": "en",
+            "original_title": "Titanic",
+            "overview": "Unhappily married, Julia Sturges decides to go to America with her two children on the Titanic. Her husband, Richard also arranges passage on the luxury liner so as to have custody of their two children. All this fades to insignificance once the ship hits an iceberg.",
+            "popularity": 2.7011,
+            "poster_path": "/rEPzO9I6LCk6Mxg1X4BsBk6oA3V.jpg",
+            "release_date": "1953-04-11",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.619,
+            "vote_count": 164
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/e9XRikkyth0GtG8RkU3XNm0oMsA.jpg",
+            "genre_ids": [
+                28,
+                53,
+                10749,
+                12,
+                18
+            ],
+            "id": 44918,
+            "title": "Titanic II",
+            "original_language": "en",
+            "original_title": "Titanic II",
+            "overview": "On the 100th anniversary of the original voyage, a modern luxury liner christened \"Titanic 2,\" follows the path of its namesake. But when a tsunami hurls an ice berg into the new ship's path, the passengers and crew must fight to avoid a similar fate.",
+            "popularity": 3.3176,
+            "poster_path": "/3m12UeP1DMfhYZyvpLftaJGsyp3.jpg",
+            "release_date": "2010-08-07",
+            "softcore": false,
+            "video": false,
+            "vote_average": 4.796,
+            "vote_count": 472
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/8FhAKRTrTLsJfXOkWL6odZeb0M1.jpg",
+            "genre_ids": [
+                18,
+                36
+            ],
+            "id": 11021,
+            "title": "Titanic",
+            "original_language": "de",
+            "original_title": "Titanic",
+            "overview": "In 1912, the Titanic embarks on its inevitable collision course with history. In the wake of the over-spending required to build the largest luxury ship in the world, White Star Line executive Sir Bruce Ismay schemes to reverse the direction of his company's plummeting stock value. Onboard the Titanic, brave German 1st Officer Petersen struggles to convince his self-important British superiors not to overexert the ship's engines.",
+            "popularity": 1.6472,
+            "poster_path": "/Al7oIXQ4dZAofBTZWm6OiXS3MEa.jpg",
+            "release_date": "1943-09-24",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.089,
+            "vote_count": 96
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/mKqBgSkWbU1TH3kYTSFJz1SGJOj.jpg",
+            "genre_ids": [
+                35,
+                10749
+            ],
+            "id": 499371,
+            "title": "Titanic",
+            "original_language": "ta",
+            "original_title": "டைட்டானிக்",
+            "overview": "",
+            "popularity": 0.7555,
+            "poster_path": "/96HzElhMpJ1FxMNwWFULRiE49kX.jpg",
+            "release_date": "2026-11-13",
+            "softcore": false,
+            "video": false,
+            "vote_average": 0.0,
+            "vote_count": 0
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/5DCIRgOrCTayoCGggVn1kyqs1Vh.jpg",
+            "genre_ids": [
+                9648,
+                53,
+                27
+            ],
+            "id": 945657,
+            "title": "Titanic 666",
+            "original_language": "en",
+            "original_title": "Titanic 666",
+            "overview": "After a mammoth cruise ship sails over the site of the Titanic’s disaster, dark and deadly events start to occur on board. As the ship’s captain investigates the tragic occurrences, it becomes clear that the passengers and crew from the original Titanic have returned.",
+            "popularity": 1.8344,
+            "poster_path": "/EX0ITg5YqDgFHjujpTNhEPaJSL.jpg",
+            "release_date": "2022-04-15",
+            "softcore": false,
+            "video": false,
+            "vote_average": 5.351,
+            "vote_count": 222
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/oTR3KI1kVQ6ULrR2X6TobDlYVzO.jpg",
+            "genre_ids": [
+                16,
+                10751
+            ],
+            "id": 44310,
+            "title": "The Legend of the Titanic",
+            "original_language": "it",
+            "original_title": "La leggenda del Titanic",
+            "overview": "Old Grandpa mouse tells to his grandchildren the \"real\" story of the Titanic disaster, including evil sharks, a giant octopus, and an evil whaling scheme.",
+            "popularity": 0.979,
+            "poster_path": "/72ITKkdanAMTeXczHPSPTT2lvf6.jpg",
+            "release_date": "1999-04-17",
+            "softcore": false,
+            "video": false,
+            "vote_average": 3.392,
+            "vote_count": 51
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/k0mwvvXFvBAVTrlYf5D2sETXMHX.jpg",
+            "genre_ids": [
+                28,
+                12,
+                18,
+                53
+            ],
+            "id": 24575,
+            "title": "Raise the Titanic",
+            "original_language": "en",
+            "original_title": "Raise the Titanic",
+            "overview": "To obtain a supply of a rare mineral, a ship raising operation is conducted for the only known source, the Titanic.",
+            "popularity": 2.2001,
+            "poster_path": "/XvukyvRCbkYKKv1TdtlyNxvzEl.jpg",
+            "release_date": "1980-08-01",
+            "softcore": false,
+            "video": false,
+            "vote_average": 5.397,
+            "vote_count": 121
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [],
+            "id": 1822422,
+            "title": "Titanic",
+            "original_language": "te",
+            "original_title": "టైటానిక్ (అంతర్వేది టు అమలాపురం)",
+            "overview": "A full-fledged comedy entertainer for the entire family. It is the story that goes on in a trip boat called 'Titanic' from Antarvedi to Amalapuram set against the backdrop of Godavari River. The film goes on in a comedy mode with wedding tour.",
+            "popularity": 0.3867,
+            "poster_path": "/5ha5eeoWodTJnfWmE6Dx297arLd.jpg",
+            "release_date": "2016-07-01",
+            "softcore": false,
+            "video": true,
+            "vote_average": 0.0,
+            "vote_count": 0
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/57cO4BcKFUJY35paldEDIKUd65h.jpg",
+            "genre_ids": [
+                35
+            ],
+            "id": 428615,
+            "title": "Titanic Waltz",
+            "original_language": "ro",
+            "original_title": "Titanic vals",
+            "overview": "Based on a comedy play by Romanian playwright Tudor Mușatescu and first performed in 1932, Titanic Waltz  satirises political ambition, familial coercion, and the absurdities of electoral politics through the travails of an incorruptible bureaucrat hounded by his relatives to run for office",
+            "popularity": 0.6096,
+            "poster_path": "/7O80nMSFTL1QIVoXVvZM3lUywJl.jpg",
+            "release_date": "1965-01-25",
+            "softcore": false,
+            "video": true,
+            "vote_average": 7.4,
+            "vote_count": 10
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                18
+            ],
+            "id": 357517,
+            "title": "Titanic",
+            "original_language": "de",
+            "original_title": "Titanic",
+            "overview": "",
+            "popularity": 0.2143,
+            "poster_path": "/yi73me6Jl3zDelS9pQK5jtMRhsc.jpg",
+            "release_date": "1984-03-16",
+            "softcore": false,
+            "video": false,
+            "vote_average": 7.1,
+            "vote_count": 8
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/2CNnykMz8akvD7YYURXdBIQbYgH.jpg",
+            "genre_ids": [
+                18
+            ],
+            "id": 83036,
+            "title": "Titanic Town",
+            "original_language": "en",
+            "original_title": "Titanic Town",
+            "overview": "Belfast 1972: The politically naive Bernie is trying to bring up a normal family in less than normal surroundings. Her best friend is accidentally shot dead by the IRA, and her neighbours are constantly raided by the army. In this climate of fear she stands up and condemns the murders. Criticising both factions, her call for a ceasefire is interpreted as an attack against the IRA, and as her peace movement takes momentum, she and her family are placed in the frontline.",
+            "popularity": 0.9574,
+            "poster_path": "/8gl2aeimAngsRHqZQwUKyp93Bdx.jpg",
+            "release_date": "1998-08-08",
+            "softcore": false,
+            "video": false,
+            "vote_average": 5.3,
+            "vote_count": 7
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [],
+            "id": 1806590,
+            "title": "Titanic",
+            "original_language": "cs",
+            "original_title": "Titaniku zkáza",
+            "overview": "A wild party is taking place on board the sinking ship of late socialism, dominated by a fiery political speech by Milan Kohout. At times, the film shifts from dramatic scenes to a television programme about the importance of water. As time goes on, events spiral out of control and the chaos intensifies as catastrophe looms.",
+            "popularity": 0.0788,
+            "poster_path": "/gLgDgsZe0aScSy6MqL3L2mAYsSA.jpg",
+            "release_date": "1982-01-01",
+            "softcore": false,
+            "video": false,
+            "vote_average": 0.0,
+            "vote_count": 0
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/255fuSu5ExomYMjU0sVvHHN7IVR.jpg",
+            "genre_ids": [
+                35,
+                27
+            ],
+            "id": 4240,
+            "title": "Titanic 2000",
+            "original_language": "en",
+            "original_title": "Titanic 2000",
+            "overview": "The luxury liner Titanic 2000 has set sail on its maiden voyage, and one of the passengers is the vampire Vladamina. Vladamina is searching for a woman she can turn into a vampire queen, and frustrated rock groupie Shari looks to be a perfect target. As various people get seduced and/or killed as the liner continues on its doomed voyage, Shari must chose between eternity as a living dead sex slave or a frigid grave at the bottom of the ocean.",
+            "popularity": 1.2094,
+            "poster_path": "/ib66R8D34o2Bffmp0dk5UUB6WHA.jpg",
+            "release_date": "1999-01-01",
+            "softcore": false,
+            "video": false,
+            "vote_average": 3.028,
+            "vote_count": 18
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                18,
+                10770
+            ],
+            "id": 49129,
+            "title": "Buffet Titanic",
+            "original_language": "sh",
+            "original_title": "Bife 'Titanik'",
+            "overview": "Based on a short story of Ivo Andrić, famous Yugoslav Nobel Prize winner, this film is set in Sarajevo during WW2. Mento is a humble, poor Jew who runs a caffe. Stjepan is a man of unknown background, with no social or psychological dimension, who joined Nazis to leave any sort of trace behind himself.",
+            "popularity": 0.773,
+            "poster_path": "/5cZeygM1T2g9aVdiewfa3qXMp3L.jpg",
+            "release_date": "1979-01-01",
+            "softcore": false,
+            "video": false,
+            "vote_average": 5.9,
+            "vote_count": 12
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/nafaHRX4H386m7GXQYmt9wtDrFR.jpg",
+            "genre_ids": [
+                878,
+                14,
+                18
+            ],
+            "id": 1000843,
+            "title": "Titanic Ocean",
+            "original_language": "ja",
+            "original_title": "Titanic Ocean",
+            "overview": "Kyoko, a young Japanese girl training to become a professional mermaid, is saved by her coach's mouth-to-mouth \"kiss of life\". Desire awakens within her, she finds her mermaid voice and discovers the devastating effects of her singing, which will lead her to face the other side of the world.",
+            "popularity": 1.1266,
+            "poster_path": "/1tv0zJ5fPtvll6VX1dZLtLTP7dJ.jpg",
+            "release_date": "2027-01-28",
+            "softcore": false,
+            "video": false,
+            "vote_average": 0.0,
+            "vote_count": 0
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/da0kM8V9JXCxcstmMTw3n8nSGcf.jpg",
+            "genre_ids": [
+                99
+            ],
+            "id": 213362,
+            "title": "Reflections on Titanic",
+            "original_language": "en",
+            "original_title": "Reflections on Titanic",
+            "overview": "An enthralling and fast-paced four-part documentary feature that covers the making of one of the last major Hollywood epics; Titanic. Cast and crew speak on setting the sinking of the ship against a classic romance. The feature also examines casting and the young couple headlining the film, DiCaprio's and Winslet's on-set friendship and their differing acting styles, the expansive sets and filming locations, the authenticity of the recreated ship, James Cameron's work and dedication, and budgeting. And many more aspects of the film are overviewed.",
+            "popularity": 1.2202,
+            "poster_path": "/4TxXJqt7UrsgsCuiW8H2YN51t5g.jpg",
+            "release_date": "2012-09-10",
+            "softcore": false,
+            "video": false,
+            "vote_average": 7.0,
+            "vote_count": 34
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/4Sddw1BFQFHOIQZ3DY7QS0mGnVe.jpg",
+            "genre_ids": [
+                16,
+                10751
+            ],
+            "id": 71235,
+            "title": "Titanic: The Legend Goes On...",
+            "original_language": "it",
+            "original_title": "Titanic: La leggenda continua",
+            "overview": "An animated retelling of the worst passenger ship disaster in history. In this version, love blossoms between the upper-class Sir William and the blue-collar Angelica, who is hoping to find romance in America. At the same time, there are also a number of animal passengers, including talking dogs, cats and mice, who are also looking forward to arriving in the New World.",
+            "popularity": 1.4938,
+            "poster_path": "/s1PHRSlos2hIFrtA8Ze0JybJTGb.jpg",
+            "release_date": "2000-09-15",
+            "softcore": false,
+            "video": false,
+            "vote_average": 2.797,
+            "vote_count": 79
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [],
+            "id": 760524,
+            "title": "Titanic",
+            "original_language": "en",
+            "original_title": "Titanic",
+            "overview": "\"Titanic\" is a Punjabi feature film. It is family movie. \"Titanic\" is based on a young boy's life whose dreams are so high. He wants to join Indian Navy. Unfortunately his life completely changed due to week financial conditions at home. He starts his work at low level driving of Autoriksha. He works so hard and he faces many obstacles in this work. At the end he accepted that his vehicle is submarine for him.",
+            "popularity": 0.39,
+            "poster_path": null,
+            "release_date": "2018-12-21",
+            "softcore": false,
+            "video": false,
+            "vote_average": 8.1,
+            "vote_count": 5
+        },
+        {
+            "adult": false,
+            "backdrop_path": null,
+            "genre_ids": [
+                99
+            ],
+            "id": 1124589,
+            "title": "Titanic",
+            "original_language": "en",
+            "original_title": "Titanic",
+            "overview": "This documentary explores the incredible history of the Titanic. From the crew to its final hours, Titanic chronicles this incredible story like never before. Get ready for Titanic.",
+            "popularity": 0.3177,
+            "poster_path": "/l7rAG4P16SNFdPmWfTC8ZQydOon.jpg",
+            "release_date": "2023-02-07",
+            "softcore": false,
+            "video": false,
+            "vote_average": 7.9,
+            "vote_count": 9
+        }
+    ],
+    "total_pages": 11,
+    "total_results": 217
 }
