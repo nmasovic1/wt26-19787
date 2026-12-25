@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="bs">
+<head>
+    <meta charset="UTF-8">
+    <title>Katalog</title>
+</head>
+<body>
+    <h1>Pretraga kataloga</h1>
+
+    <input type="text" id="naziv"
+           placeholder="Unesite naziv">
+
+    <select id="kategorija">
+        <option value="Sve">Sve</option>
+        <option value="Tehnika">Tehnika</option>
+        <option value="Odjeća">Odjeća</option>
+        <option value="Knjige">Knjige</option>
+    </select>
+
+    <button id="pretrazi">Pretraži</button>
+
+    <div id="rezultati"></div>
+
+    <script>
+        const dugme = document.getElementById("pretrazi");
+        const rezultati = document.getElementById("rezultati");
+
+        dugme.addEventListener("click", function () {
+            const naziv = document.getElementById("naziv").value;
+            const kategorija =
+                document.getElementById("kategorija").value;
+
+            rezultati.textContent = "Učitavanje...";
+            dugme.disabled = true;
+
+            const ajax = new XMLHttpRequest();
+
+            ajax.onload = function () {
+                if (ajax.status !== 200) {
+                    rezultati.textContent = "Greška pri pretrazi.";
+                    return;
+                }
+
+                try {
+                    const podaci = JSON.parse(ajax.responseText);
+
+                    rezultati.textContent = "";
+
+                    if (podaci.length === 0) {
+                        rezultati.textContent =
+                            "Nema pronađenih rezultata.";
+                        return;
+                    }
+
+                    podaci.forEach(function (zapis) {
+                        const p = document.createElement("p");
+
+                        p.textContent =
+                            zapis.naziv + " - " + zapis.kategorija;
+
+                        rezultati.appendChild(p);
+                    });
+                } catch (e) {
+                    rezultati.textContent =
+                        "Neispravan odgovor servera.";
+                }
+            };
+
+            ajax.onerror = function () {
+                rezultati.textContent = "Greška u komunikaciji.";
+            };
+
+            ajax.onloadend = function () {
+                dugme.disabled = false;
+            };
+
+            const url = "/pretraga?naziv=" +
+                encodeURIComponent(naziv) +
+                "&kategorija=" +
+                encodeURIComponent(kategorija);
+
+            ajax.open("GET", url, true);
+            ajax.send();
+        });
+    </script>
+</body>
+</html>

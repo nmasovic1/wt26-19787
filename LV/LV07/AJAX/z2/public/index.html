@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="bs">
+<head>
+    <meta charset="UTF-8">
+    <title>Stanje resursa</title>
+</head>
+<body>
+    <h1>Stanje resursa</h1>
+
+    <h2>Sala 1</h2>
+    <p id="sala1">Nema podataka.</p>
+
+    <h2>Sala 2</h2>
+    <p id="sala2">Nema podataka.</p>
+
+    <button id="osvjezi">Osvježi podatke</button>
+
+    <script>
+        const dugme = document.getElementById("osvjezi");
+
+        dugme.addEventListener("click", function () {
+            dugme.disabled = true;
+
+            let zavrseni = 0;
+
+            function zavrsi() {
+                zavrseni++;
+
+                if (zavrseni === 2) {
+                    dugme.disabled = false;
+                }
+            }
+
+            function ucitaj(url, id) {
+                const polje = document.getElementById(id);
+                polje.textContent = "Učitavanje...";
+
+                const ajax = new XMLHttpRequest();
+
+                ajax.onload = function () {
+                    if (ajax.status === 200) {
+                        try {
+                            const podaci = JSON.parse(
+                                ajax.responseText
+                            );
+
+                            polje.textContent =
+                                podaci.naziv +
+                                " - slobodna mjesta: " +
+                                podaci.slobodnaMjesta +
+                                " (uspješno učitano)";
+                        } catch (e) {
+                            polje.textContent =
+                                "Neispravan odgovor servera.";
+                        }
+                    } else {
+                        polje.textContent =
+                            "Greška pri učitavanju.";
+                    }
+                };
+
+                ajax.onerror = function () {
+                    polje.textContent = "Greška u komunikaciji.";
+                };
+
+                ajax.ontimeout = function () {
+                    polje.textContent = "Zahtjev je istekao.";
+                };
+
+                ajax.onloadend = zavrsi;
+
+                ajax.open("GET", url, true);
+                ajax.timeout = 10000;
+                ajax.send();
+            }
+
+            ucitaj("/sala1", "sala1");
+            ucitaj("/sala2", "sala2");
+        });
+    </script>
+</body>
+</html>
